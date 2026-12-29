@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pyvisa
+pymeasure
+jupyterlab
+# A VISA backend with a GPIB interface (e.g. NI-VISA) is also required.
